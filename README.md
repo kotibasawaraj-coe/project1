@@ -1,1 +1,1 @@
-# project1
+# Test cases generation only
